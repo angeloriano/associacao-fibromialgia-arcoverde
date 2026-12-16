@@ -52,7 +52,7 @@ export function NavigationChrome({
           aria-label="Voltar ao início"
         >
           <img
-            src="/images/logo-clean.png"
+            src="./images/logo-clean.png"
             alt="Associação de Fibromialgia de Arcoverde"
             className="brand-avatar"
           />
@@ -171,7 +171,7 @@ export function NavigationChrome({
           <div className="menu-drawer glass-card" onClick={(e) => e.stopPropagation()}>
             <div className="menu-drawer-head">
               <div className="menu-drawer-brand">
-                <img src="/images/logo-clean.png" alt="Logo" className="menu-drawer-logo" />
+                <img src="./images/logo-clean.png" alt="Logo" className="menu-drawer-logo" />
                 <div>
                   <p className="menu-drawer-eyebrow">Mapa do Santuário 3D</p>
                   <h3 className="menu-drawer-title font-editorial">

@@ -10,7 +10,7 @@ export function Preloader({ progress, ready }: PreloaderProps) {
         <div className="preloader-emblem-wrap">
           <div className="preloader-halo animate-pulse-halo" />
           <img
-            src="/images/logo-clean.png"
+            src="./images/logo-clean.png"
             alt="Logo da Associação de Fibromialgia de Arcoverde"
             className="preloader-logo"
           />

@@ -83,7 +83,7 @@ export function RoomOverlay({
 
             <div className="crest-feature-box">
               <img
-                src="/images/logo-clean.png"
+                src="./images/logo-clean.png"
                 alt="Brasão da Associação de Fibromialgia de Arcoverde"
                 className="crest-feature-img"
               />
@@ -97,7 +97,7 @@ export function RoomOverlay({
                   className="inline-link-btn"
                   onClick={() =>
                     onOpenOfficialCard(
-                      '/images/logo-original.jpg',
+                      './images/logo-original.jpg',
                       'Brasão Oficial — Associação de Fibromialgia de Arcoverde'
                     )
                   }

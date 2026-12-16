@@ -174,8 +174,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Movimento terapêutico gradual e seguro',
       'Ações educativas e acompanhamento aos associados',
     ],
-    portraitUrl: '/images/roberta-portrait.jpg',
-    officialCardUrl: '/images/roberta-card.jpg',
+    portraitUrl: './images/roberta-portrait.jpg',
+    officialCardUrl: './images/roberta-card.jpg',
     accentColor: '#6b2fb5',
   },
   {
@@ -191,8 +191,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Suporte à energia, sono e saúde intestinal',
       'Orientação nutricional integrada ao tratamento',
     ],
-    portraitUrl: '/images/mozart-portrait.jpg',
-    officialCardUrl: '/images/mozart-card.jpg',
+    portraitUrl: './images/mozart-portrait.jpg',
+    officialCardUrl: './images/mozart-card.jpg',
     accentColor: '#2c7a4b',
   },
 ];

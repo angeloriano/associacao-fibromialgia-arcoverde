@@ -111,7 +111,7 @@ export function SanctuaryScene({ activeRoom, onLoadProgress, onReady }: Sanctuar
 
     // Architectural crest medallion on front of the central island plinth
     const texLoader = new THREE.TextureLoader();
-    const crestTexture = texLoader.load('/images/logo-clean.png');
+    const crestTexture = texLoader.load('./images/logo-clean.png');
     crestTexture.colorSpace = THREE.SRGBColorSpace;
     const medallionGeo = new THREE.CircleGeometry(0.42, 48);
     const medallionMat = new THREE.MeshStandardMaterial({
@@ -142,7 +142,7 @@ export function SanctuaryScene({ activeRoom, onLoadProgress, onReady }: Sanctuar
 
     const loader = new GLTFLoader();
     loader.load(
-      '/models/santuario.glb',
+      './models/santuario.glb',
       (gltf) => {
         sanctuaryGroup = gltf.scene;
         sanctuaryGroup.traverse((child) => {
