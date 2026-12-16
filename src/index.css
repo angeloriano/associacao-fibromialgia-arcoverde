@@ -1,0 +1,138 @@
+:root {
+  --bg-ivory: #f6f1f3;
+  --bg-lavender: #ebe2f4;
+  --ink-primary: #1f172b;
+  --ink-secondary: #4c3f5e;
+  --ink-muted: #76688a;
+  --accent-purple: #6b2fb5;
+  --accent-violet: #8b5cf6;
+  --accent-emerald: #2c7a4b;
+  --accent-gold: #c7a069;
+  --glass-bg: rgba(250, 246, 252, 0.72);
+  --glass-bg-strong: rgba(252, 249, 255, 0.88);
+  --glass-border: rgba(114, 78, 168, 0.16);
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-ui {
+  font-family: var(--font-sans);
+}
+
+/* Custom subtle scrollbars for inner panels */
+.panel-scroll {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(107, 47, 181, 0.25) transparent;
+}
+
+.panel-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb {
+  background: rgba(107, 47, 181, 0.25);
+  border-radius: 999px;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulseHalo {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-pulse-halo {
+  animation: pulseHalo 4s ease-in-out infinite;
+}
+
+/* Unseen-inspired glass pill buttons */
+.glass-pill {
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 8px 32px rgba(42, 22, 74, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.35s ease;
+}
+
+.glass-pill:hover {
+  background: var(--glass-bg-strong);
+  border-color: rgba(107, 47, 181, 0.35);
+  transform: translateY(-1px);
+  box-shadow:
+    0 12px 36px rgba(67, 31, 118, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.glass-card {
+  background: rgba(252, 248, 254, 0.78);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(124, 86, 178, 0.18);
+  box-shadow:
+    0 24px 64px rgba(34, 18, 62, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* Portrait arch mask echoing the 3D WebGL arches */
+.arch-frame {
+  border-radius: 999px 999px 22px 22px;
+  overflow: hidden;
+  position: relative;
+}
