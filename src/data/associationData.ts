@@ -160,6 +160,12 @@ export const ROOM_CHAPTERS: RoomChapter[] = [
   },
 ];
 
+export const DEVELOPER_CREDIT = {
+  name: 'Angelo Araujo',
+  label: 'Dev',
+  url: 'https://angeloriano.github.io/angelo-araujo-portfolio/',
+};
+
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: 'dra-roberta-lima',
@@ -195,15 +201,66 @@ export const TEAM_MEMBERS: TeamMember[] = [
     officialCardUrl: './images/mozart-card.jpg',
     accentColor: '#2c7a4b',
   },
+  {
+    id: 'dra-ana-paula-tenorio',
+    name: 'Dra. Ana Paula Tenório',
+    role: 'Psicóloga Oficial',
+    badge: 'Psicologia · Saúde Emocional',
+    specialty: 'Psicologia Clínica e Acolhimento',
+    quote:
+      'Psicóloga Oficial da Associação de Fibromialgia de Arcoverde — oferecendo escuta qualificada, acolhimento emocional e suporte psicológico para o enfrentamento diário da dor crônica.',
+    focusAreas: [
+      'Manejo emocional do estresse, ansiedade e fadiga',
+      'Estratégias psicológicas de enfrentamento à dor',
+      'Fortalecimento da autoestima e do bem-estar',
+    ],
+    portraitUrl: './images/ana-paula-portrait.jpg',
+    officialCardUrl: './images/ana-paula-card.jpg',
+    accentColor: '#7b3fe4',
+  },
+  {
+    id: 'dr-cazuza',
+    name: 'Dr. Cazuza',
+    role: 'Psicanalista Oficial',
+    badge: 'Psicanálise · Escuta Profunda',
+    specialty: 'Psicanálise e Cuidado Subjetivo',
+    quote:
+      'Psicanalista Oficial da Associação de Fibromialgia de Arcoverde — acolhendo a dimensão subjetiva da dor e promovendo espaço de fala e cuidado integral aos associados.',
+    focusAreas: [
+      'Escuta psicanalítica sensível à dor invisível',
+      'Elaboração emocional de sobrecargas e vivências',
+      'Apoio contínuo aos associados em Arcoverde',
+    ],
+    portraitUrl: './images/cazuza-portrait.jpg',
+    officialCardUrl: './images/cazuza-card.jpg',
+    accentColor: '#5c2d91',
+  },
+  {
+    id: 'larissa-vidal',
+    name: 'Larissa Vidal',
+    role: 'Profissional Parceira',
+    badge: 'Fisioterapia Ortofuncional · Parceria',
+    specialty: 'Fisioterapeuta Ortofuncional',
+    quote:
+      'Fisioterapeuta Ortofuncional, atuando no cuidado da dor, na melhora da funcionalidade, postura, mobilidade e qualidade de vida das pessoas com Fibromialgia.',
+    focusAreas: [
+      'Cuidado direcionado da dor musculoesquelética',
+      'Melhora da funcionalidade, postura e mobilidade',
+      'Apoio à qualidade de vida de pessoas com fibromialgia',
+    ],
+    portraitUrl: './images/larissa-portrait.jpg',
+    officialCardUrl: './images/larissa-card.jpg',
+    accentColor: '#6b2fb5',
+  },
 ];
 
 export const CARE_PILLARS: CarePillar[] = [
   {
     number: '01',
-    title: 'Fisioterapia & Movimento Gentil',
-    subtitle: 'Com Dra. Roberta Lima',
+    title: 'Fisioterapia & Ortofuncional',
+    subtitle: 'Dra. Roberta Lima & Larissa Vidal',
     description:
-      'Alongamentos assistidos, liberação de tensão miofascial e exercícios progressivos que respeitam os limites individuais de fadiga e sensibilidade.',
+      'Alongamentos assistidos, alinhamento postural, funcionalidade, mobilidade e exercícios progressivos que respeitam os limites individuais.',
     tag: 'Corpo em Equilíbrio',
   },
   {
@@ -216,16 +273,16 @@ export const CARE_PILLARS: CarePillar[] = [
   },
   {
     number: '03',
-    title: 'Acolhimento & Escuta Ativa',
-    subtitle: 'Comunidade Arcoverde',
+    title: 'Psicologia, Psicanálise & Escuta',
+    subtitle: 'Dra. Ana Paula Tenório & Dr. Cazuza',
     description:
-      'Rodas de conversa, troca de vivências e suporte mútuo para validar a dor de quem convive com a fibromialgia e fortalecer vínculos.',
-    tag: 'Pertencimento',
+      'Acolhimento psicológico e psicanalítico, rodas de conversa e escuta sem julgamentos para cuidar da saúde emocional de quem sente.',
+    tag: 'Saúde Mental',
   },
   {
     number: '04',
     title: 'Informação & Direitos',
-    subtitle: 'Conscientização',
+    subtitle: 'Associação Arcoverde',
     description:
       'Campanhas em Arcoverde, orientação sobre direitos da pessoa com fibromialgia e combate ao preconceito contra dores crônicas.',
     tag: 'Dignidade',

@@ -77,7 +77,7 @@ export function TeamSection({ onOpenOfficialCard }: TeamSectionProps) {
       <div className="team-future-banner glass-pill">
         <span className="future-dot" />
         <span>
-          <strong>Rede em expansão:</strong> Psicologia, Reumatologia, Terapias Integrativas e Advocacia Social em processo de integração.
+          <strong>Equipe multidisciplinar:</strong> Fisioterapia, Fisioterapia Ortofuncional, Nutrição, Psicologia e Psicanálise em prol dos associados de Arcoverde.
         </span>
       </div>
     </div>

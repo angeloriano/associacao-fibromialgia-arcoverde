@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { Volume2, VolumeX, Menu, X, ChevronLeft, ChevronRight, Sparkles } from 'lucide-react';
-import { ROOM_CHAPTERS, type RoomId } from '../data/associationData';
+import { Volume2, VolumeX, Menu, X, ChevronLeft, ChevronRight, Code2, ExternalLink } from 'lucide-react';
+import { DEVELOPER_CREDIT, ROOM_CHAPTERS, type RoomId } from '../data/associationData';
 
 interface NavigationChromeProps {
   activeRoom: RoomId;
@@ -125,10 +125,19 @@ export function NavigationChrome({
 
       {/* Bottom Spatial HUD Bar */}
       <footer className="nav-footer">
-        <div className="footer-hint glass-pill hide-mobile">
-          <Sparkles size={13} className="accent-purple-icon" />
-          <span>Mova o cursor para interagir com a água · Role ou clique para explorar</span>
-        </div>
+        <a
+          href={DEVELOPER_CREDIT.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="dev-credit-pill glass-pill"
+          title={`Portfólio de ${DEVELOPER_CREDIT.name}`}
+        >
+          <Code2 size={13} className="accent-purple-icon" />
+          <span>
+            Dev: <strong>{DEVELOPER_CREDIT.name}</strong>
+          </span>
+          <ExternalLink size={12} className="dev-credit-ext" />
+        </a>
 
         <div className="footer-stepper glass-pill">
           <button
@@ -204,6 +213,19 @@ export function NavigationChrome({
                 </button>
               ))}
             </div>
+
+            <a
+              href={DEVELOPER_CREDIT.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="menu-drawer-dev"
+            >
+              <Code2 size={14} className="accent-purple-icon" />
+              <span>
+                Desenvolvido por <strong>{DEVELOPER_CREDIT.name}</strong>
+              </span>
+              <ExternalLink size={13} />
+            </a>
           </div>
         </div>
       )}

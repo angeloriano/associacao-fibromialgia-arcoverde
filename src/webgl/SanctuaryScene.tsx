@@ -96,8 +96,8 @@ export function SanctuaryScene({ activeRoom, onLoadProgress, onReady }: Sanctuar
     fillLight.position.set(-10, 8, 12);
     scene.add(fillLight);
 
-    const ribbonGlowLight = new THREE.PointLight('#9e6bf5', 1.6, 8, 1.5);
-    ribbonGlowLight.position.set(0, 2.5, 1.8);
+    const ribbonGlowLight = new THREE.PointLight('#cfaeff', 1.85, 9, 1.4);
+    ribbonGlowLight.position.set(0, 2.6, 1.8);
     scene.add(ribbonGlowLight);
 
     // Sky & Luminous Particles
@@ -109,22 +109,18 @@ export function SanctuaryScene({ activeRoom, onLoadProgress, onReady }: Sanctuar
     const water = createReflectiveWater(width, height, dpr);
     scene.add(water.mesh);
 
-    // Architectural crest medallion on front of the central island plinth
-    const texLoader = new THREE.TextureLoader();
-    const crestTexture = texLoader.load('./images/logo-clean.png');
-    crestTexture.colorSpace = THREE.SRGBColorSpace;
-    const medallionGeo = new THREE.CircleGeometry(0.42, 48);
-    const medallionMat = new THREE.MeshStandardMaterial({
-      map: crestTexture,
-      transparent: true,
-      roughness: 0.35,
-      metalness: 0.05,
+    // Minimalist architectural lilac-gold seal on front of the central island plinth
+    const sealGeo = new THREE.CircleGeometry(0.36, 48);
+    const sealMat = new THREE.MeshStandardMaterial({
+      color: '#d8c5f2',
+      roughness: 0.45,
+      metalness: 0.08,
     });
-    const medallionMesh = new THREE.Mesh(medallionGeo, medallionMat);
-    medallionMesh.position.set(0, 0.45, 1.66);
-    scene.add(medallionMesh);
+    const sealMesh = new THREE.Mesh(sealGeo, sealMat);
+    sealMesh.position.set(0, 0.45, 1.66);
+    scene.add(sealMesh);
 
-    const medallionRingGeo = new THREE.RingGeometry(0.42, 0.455, 48);
+    const medallionRingGeo = new THREE.RingGeometry(0.36, 0.395, 48);
     const medallionRingMat = new THREE.MeshStandardMaterial({
       color: '#d4b483',
       metalness: 0.85,
@@ -357,11 +353,10 @@ export function SanctuaryScene({ activeRoom, onLoadProgress, onReady }: Sanctuar
 
       water.dispose();
       sky.dispose();
-      medallionGeo.dispose();
-      medallionMat.dispose();
+      sealGeo.dispose();
+      sealMat.dispose();
       medallionRingGeo.dispose();
       medallionRingMat.dispose();
-      crestTexture.dispose();
       envTex.dispose();
       pmrem.dispose();
 

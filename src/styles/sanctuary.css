@@ -243,14 +243,49 @@
   pointer-events: auto;
 }
 
-.footer-hint {
+.dev-credit-pill {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   padding: 8px 14px;
   border-radius: 999px;
   font-size: 0.73rem;
   color: var(--ink-secondary);
+  text-decoration: none;
+}
+
+.dev-credit-pill strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.dev-credit-ext {
+  opacity: 0.65;
+}
+
+.menu-drawer-dev {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(107, 47, 181, 0.06);
+  border: 1px solid rgba(107, 47, 181, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-drawer-dev strong {
+  color: var(--ink-primary);
+}
+
+.menu-drawer-dev:hover {
+  background: rgba(107, 47, 181, 0.12);
+  border-color: var(--accent-purple);
 }
 
 .footer-stepper {
@@ -623,7 +658,16 @@
 .team-cards-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 14px;
+}
+
+@media (min-width: 861px) {
+  .team-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: 560px;
+    width: 100%;
+    justify-self: center;
+  }
 }
 
 .team-card {
@@ -1233,14 +1277,21 @@
   }
 
   .room-stage {
-    padding: calc(112px + env(safe-area-inset-top, 0px)) 12px calc(76px + env(safe-area-inset-bottom, 0px));
+    padding: calc(112px + env(safe-area-inset-top, 0px)) 12px calc(104px + env(safe-area-inset-bottom, 0px));
   }
 
   .nav-footer {
-    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px));
     left: 12px;
     right: 12px;
-    justify-content: center;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .dev-credit-pill {
+    padding: 5px 12px;
+    font-size: 0.68rem;
   }
 
   .footer-stepper {
@@ -1329,7 +1380,7 @@
 
   .content-panel {
     width: 100%;
-    max-height: calc(100dvh - 196px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 224px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
     padding: 1.25rem 1.15rem;
     border-radius: 24px;
     background: rgba(252, 248, 254, 0.88);
@@ -1366,7 +1417,7 @@
   }
 
   .team-layout-inner {
-    max-height: calc(100dvh - 196px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 224px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
     gap: 10px;
     padding-right: 0;
   }

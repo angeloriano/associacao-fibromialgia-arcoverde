@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from 'react';
-import { ArrowRight, Heart, Sparkles, Users, MapPin, Check, Eye } from 'lucide-react';
+import { ArrowRight, Heart, Sparkles, Users, MapPin, Check, Eye, ExternalLink } from 'lucide-react';
 import {
   CARE_PILLARS,
+  DEVELOPER_CREDIT,
   ROOM_CHAPTERS,
   type RoomId,
 } from '../data/associationData';
@@ -290,6 +291,18 @@ export function RoomOverlay({
                 </button>
               </div>
             )}
+
+            <a
+              href={DEVELOPER_CREDIT.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="menu-drawer-dev"
+            >
+              <span>
+                Site desenvolvido por <strong>{DEVELOPER_CREDIT.name}</strong>
+              </span>
+              <ExternalLink size={13} />
+            </a>
           </div>
         </section>
       )}
